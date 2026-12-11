@@ -1,4 +1,4 @@
-# ISSC Publication Portal (DRAFT)
+# ISSC Publication Portal
 
 Repository for ISSC publications in review
 
@@ -12,9 +12,6 @@ Check the <a href="https://github.com/LSSTISSC/PubCom-sandbox/issues">issue page
 
 Use one of the links below to announce your publication:
   - <a href="https://github.com/LSSTISSC/PubCom-sandbox/issues/new?assignees=&labels=Publication&projects=&template=new-publication.md&title=Your+publication+name+" target="_blank"  >New Generic Publication
-
-_(We could have separate issue templates for publication types, or by the mandatory/encouraged/optional designations, or by the timed tracks, or leave it like this.
-It is possible to automatically add labels based on which template was used, so this would be a good reason to have separate templates by type or track.)_
 
 Clicking on these links will direct you to a Publication template.
 Make sure to fill-in your publication information, in as much detail as you can. 
@@ -57,11 +54,3 @@ Send an email to the collaboration announcing the deadline and including a link 
 
 Send an email to the collaboration announcing the new deadline for final approval of responses to feedback.
 
-### (INTERNAL to PubCom) To-do list
-
-We need to agree on how/where the actual document for papers should be put. 
-Currently there's a spot in the template for posting a link to the paper, the same spot that's for a link to any other kind of publication.
-Ideally, reviewers would leave comments inline, but that's not really feasible for many papers that are complicated to compile locally.
-
-How to indicate whether author responses are satisfactory?
-This might be better as a PR than as issues. . .
