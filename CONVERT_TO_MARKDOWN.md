@@ -1,5 +1,8 @@
 # ISSC PubCom — Converting LaTeX or PDF manuscripts to reviewable Markdown
 
+> **Repository context.** This is the public `LSSTISSC/Publications` repository. The procedures below were tested in [the PubCom sandbox](https://github.com/lionandjelka/pubcom-sandbox-test). A Draft PR is the review record; do not put restricted or confidential material in a public Issue, PR, or attachment. The approved ISSC publication policy governs real release and authorship decisions.
+
+
 **Purpose.** This is an optional technical guide for creating `manuscript_v1.md` alongside an authoritative `manuscript_v1.pdf`. The **current mock review uses both formats**, but PubCom has not decided whether Markdown will be mandatory for real papers. See [README.md](README.md) and [REVIEW_PROTOCOL.md](REVIEW_PROTOCOL.md).
 
 **Use the source manuscript if possible.** Converting LaTeX to Markdown is usually more reliable than extracting text from the formatted PDF. Neither path guarantees faithful preservation of mathematics, figures, tables or references; the author (or designated conversion helper) must check the result before review.

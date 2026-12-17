@@ -1,5 +1,8 @@
 # ISSC PubCom — asynchronous mock publication review
 
+> **Repository context.** This is the public `LSSTISSC/Publications` repository. The procedures below were tested in [the PubCom sandbox](https://github.com/lionandjelka/pubcom-sandbox-test). A Draft PR is the review record; do not put restricted or confidential material in a public Issue, PR, or attachment. The approved ISSC publication policy governs real release and authorship decisions.
+
+
 **Pilot format:** one fictional manuscript, one volunteer submitting author outside PubCom, one Paper Handler, two reviewers and one PubCom Chair. The exercise spans **10 working days**, with no live meeting required. A short **optional recorded repository tour (5–7 minutes)** can be shared before Day 1.
 
 > **TRAINING ONLY.** This repository is public. Do not upload real unpublished manuscripts, proprietary Rubin data, sensitive reviewer discussions, or personal records. A successful GitHub exercise is not authorization to submit a paper. The compressed schedule below tests the *workflow only*: it does **not** meet or replace any formally required ISSC review period. The current approved ISSC publication policy takes precedence.
@@ -16,11 +19,11 @@
 
 ## Before Day 1 — Chair / organizer
 
-1. Confirm the [repository](https://github.com/lionandjelka/pubcom-sandbox-test) has the latest instructions on `main` and the volunteer knows how to open a **Draft Pull Request (PR)**. The Chair chooses a **kickoff date**; do not assume a calendar date from this document.
+1. Confirm the [ISSC Publications repository](https://github.com/LSSTISSC/Publications) has the latest review instructions on `main` and the volunteer knows how to open a **Draft Pull Request (PR)**. The Chair chooses a **kickoff date**; do not assume a calendar date from this document.
 2. Assign **one volunteer author, one Paper Handler, Reviewer 1 and Reviewer 2**, all using different GitHub accounts where possible. Determine which participants have permission to create branches, request reviewers, apply labels, comment, and resolve threads. If review-request permissions are limited, the Handler should arrange access *before* Day 2.
 3. Send the author the **separate submission ZIP** containing `summary.md`, `manuscript_v1.md`, and `manuscript_v1.pdf`. Do **not** preload the manuscript into `main` and do **not** circulate the private scientific answer key to reviewers.
 4. Choose one communication channel for **notifications and reminders** (for example an agreed email thread plus GitHub @mentions) and one time zone for the pilot, such as **Europe/Belgrade**. In the kickoff message, supply **actual calendar dates and a cutoff time** for each stage. Working days exclude weekends and any holidays the team chooses to observe.
-5. Share a short recorded tour (optional): locate README → open a PR → `Files changed` → comments/replies → status labels → separate Handler recommendation and Chair decision. The prior [demo PR #6](https://github.com/lionandjelka/pubcom-sandbox-test/pull/6) is for illustration; the new paper requires its **own PR**.
+5. Share a short recorded tour (optional): locate README → open a PR → `Files changed` → comments/replies → status labels → separate Handler recommendation and Chair decision. The prior [sandbox demo PR #6](https://github.com/lionandjelka/pubcom-sandbox-test/pull/6) is a historical illustration; the new paper requires its **own PR**.
 
 ## Ten-working-day schedule
 
@@ -53,7 +56,7 @@ The **Paper Handler owns the clock**, not the author or reviewer. Every stage ch
 
 ## Precise GitHub workflow
 
-1. **Author:** new branch → copy mock materials to `Publications/mock-photoz-sbi-exercise-2026/` → Draft PR. Do not choose `main` as the commit destination and do not reuse PRs #5 or #6. See [author handoff](AUTHOR_HANDOFF.md).
+1. **Author:** new branch → copy mock materials to `Publications/<fictional-paper-slug>/` → Draft PR. Do not choose `main` as the commit destination, and do not reuse historical sandbox PRs #5 or #6. See [author handoff](AUTHOR_HANDOFF.md).
 2. **Handler:** read the **PDF**, summary and reviewable Markdown. After screening, mark PR Ready, choose the **Reviewers** sidebar, and apply the relevant category/class/timeline and **one current** status label. A GitHub @mention is a useful notification but is **not** the same as a formal review request.
 3. **Reviewers:** open **Files changed** → `manuscript_v1.md` → hover a line → **+** → **Start a review** → **Review changes → Comment → Submit review**. In the exercise, use `Comment` rather than GitHub's technical `Request changes` or `Approve`, unless explicitly testing those controls.
 4. **Author:** answer the *same thread*, make a commit containing `manuscript_v2.md`, update `summary.md` with version/date and a change log; notify Handler when done. The v1 file remains for comparison.

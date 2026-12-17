@@ -1,5 +1,8 @@
 # Post-exercise assessment checklist
 
+> **Repository context.** This is the public `LSSTISSC/Publications` repository. The procedures below were tested in [the PubCom sandbox](https://github.com/lionandjelka/pubcom-sandbox-test). A Draft PR is the review record; do not put restricted or confidential material in a public Issue, PR, or attachment. The approved ISSC publication policy governs real release and authorship decisions.
+
+
 **Record the actual PR URL:** [paste link]  
 **Session date:** [YYYY-MM-DD]  
 **Roles (GitHub handles):** Author [ ]; Chair [ ]; Handler [ ]; R1 [ ]; R2 [ ]; Observer [ ]

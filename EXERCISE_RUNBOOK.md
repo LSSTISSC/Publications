@@ -1,5 +1,8 @@
 # PubCom mock publication review — asynchronous runbook
 
+> **Repository context.** This is the public `LSSTISSC/Publications` repository. The procedures below were tested in [the PubCom sandbox](https://github.com/lionandjelka/pubcom-sandbox-test). A Draft PR is the review record; do not put restricted or confidential material in a public Issue, PR, or attachment. The approved ISSC publication policy governs real release and authorship decisions.
+
+
 **Format:** 10 **working days**, no live committee meeting required. The volunteer author submits a **fictional paper** through a Draft Pull Request; PubCom then processes that PR asynchronously. The authoritative step-by-step plan is [ASYNC_EXERCISE_GUIDE.md](ASYNC_EXERCISE_GUIDE.md). For responsibilities, use the unchanged [role cards](ROLE_INSTRUCTIONS.md) and [review protocol](REVIEW_PROTOCOL.md).
 
 > **This replaces the previous 60-minute live-session runbook for this pilot only.** The short test schedule is **not** the formal ISSC publication-review timetable. The approved current ISSC policies govern real papers, authorship, data rights and clearance. This is a public training repository; use fictional/safe materials only.
@@ -7,7 +10,7 @@
 ## Organizer — before kickoff
 
 - [ ] Decide Day 1 and write the **actual calendar deadline and agreed time zone** for every stage (working days exclude weekends and agreed holidays).
-- [ ] Confirm the documentation upgrade is on `main`, but **do not upload the mock manuscript into `main`**.
+- [ ] Confirm the review instructions are present in the official repository, but **do not upload the mock manuscript into `main`**.
 - [ ] Assign a separate volunteer author, Chair, Handler, R1, and R2, with usable GitHub accounts and appropriate permissions.
 - [ ] Give the volunteer the **separate author packet** (summary, Markdown manuscript and PDF), plus [AUTHOR_HANDOFF.md](AUTHOR_HANDOFF.md).
 - [ ] Keep the Chair's **private answer key** out of this public repository; share a 5–7 minute orientation recording only if helpful.
@@ -39,4 +42,4 @@
 - Post `TRAINING COMPLETED — NO REAL SCIENTIFIC CLEARANCE` in the PR Conversation, with direct links to the Handler recommendation and Chair decision.
 - Keep the fictional submission PR as an auditable training record. **Do not automatically merge it** into `main`; if appropriate, close it without merge after comments are complete.
 - Record issues using [DEBRIEF_CHECKLIST.md](DEBRIEF_CHECKLIST.md): access, notifications, discoverability, comment resolution, version control, responsibilities, and timeline feasibility.
-- Retain the old [DEMO_WALKTHROUGH.md](DEMO_WALKTHROUGH.md) and [PR #6](https://github.com/lionandjelka/pubcom-sandbox-test/pull/6) as independent historical practice examples.
+- Retain the old [historical sandbox demo](https://github.com/lionandjelka/pubcom-sandbox-test/blob/main/DEMO_WALKTHROUGH.md) and [PR #6](https://github.com/lionandjelka/pubcom-sandbox-test/pull/6) as independent historical practice examples.

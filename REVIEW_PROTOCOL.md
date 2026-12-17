@@ -1,8 +1,11 @@
-# How to review a submitted paper in GitHub — ISSC PubCom pilot
+# How to review a submitted paper — ISSC PubCom
 
-**For this mock exercise:** read `manuscript_v1.pdf` as the formatted scientific paper, and use **Pull Request → Files changed → `manuscript_v1.md`** for comments anchored to exact passages. `summary.md` is intake metadata; commenting on it does not substitute for scientific review.
+> **Repository context.** This is the public `LSSTISSC/Publications` repository. The procedures below were tested in [the PubCom sandbox](https://github.com/lionandjelka/pubcom-sandbox-test). A Draft PR is the review record; do not put restricted or confidential material in a public Issue, PR, or attachment. The approved ISSC publication policy governs real release and authorship decisions.
 
-> The sandbox is **public** and uses fictional data only. The PubCom review is **internal scientific consultation**, not journal peer review. The approved ISSC publication manual and data-rights rules supersede this training protocol.
+
+**In the tested PR workflow:** read `manuscript_v1.pdf` as the formatted scientific paper, and use **Pull Request → Files changed → `manuscript_v1.md`** for comments anchored to exact passages. `summary.md` is intake metadata; commenting on it does not substitute for scientific review.
+
+> The original sandbox used fictional data only, and the official repository is also **public**. The PubCom review is **internal scientific consultation**, not journal peer review. The approved ISSC publication manual and data-rights rules supersede this training protocol.
 
 ## 1. Types of feedback
 
@@ -14,7 +17,7 @@ Do not assign scientific priority simply from GitHub 👍 reactions. Discuss mat
 
 ## 2. Preferred method — submit all line comments in one review
 
-**Why:** During the 11 November 2026 mock review, the author received separate email notifications for independently published comments. GitHub allows the reviewer to collect comments as **pending** and submit them together.
+**Why:** During the 11 November 2026 sandbox mock review, the author received separate email notifications for independently published comments. GitHub allows the reviewer to collect comments as **pending** and submit them together.
 
 1. Open the requested **Pull Request** and read the PDF and summary.
 2. Select **Files changed** and find `manuscript_v1.md`.
@@ -22,7 +25,7 @@ Do not assign scientific priority simply from GitHub 👍 reactions. Discuss mat
 4. Click **Start a review**, **not** **Add single comment**. The comment is saved as **pending**, initially visible only to the reviewing user.
 5. Continue reading. For each new issue, click **+** and **Add review comment**; do not submit yet.
 6. When finished, click **Review changes** or **Submit review** at the top/right of the diff (UI wording can vary).
-7. Add a short overall summary and select **Comment** as the *GitHub review outcome* for this pilot.
+7. Add a short overall summary and select **Comment** as the *GitHub review outcome* for the tested workflow.
 8. Click **Submit review**. Now the author and Handler can view the complete set of comments.
 9. Post a short `REVIEW 1 COMPLETE — manuscript v1 — [date]` note in the review summary if useful; a separate Handler handoff comment can carry deadlines.
 
@@ -32,7 +35,7 @@ Do not assign scientific priority simply from GitHub 👍 reactions. Discuss mat
 
 ## 3. Alternative method under evaluation — one consolidated PDF referee report
 
-Some reviewers prefer a single document, especially for long LaTeX manuscripts. **This option is being tested and has not replaced the current PDF + Markdown pilot format.**
+Some reviewers prefer a single document, especially for long LaTeX manuscripts. **This is a supported **numbered-response alternative to consider**, but the original sandbox exercise tested PDF plus Markdown; no new universal submission-format rule is created here.**
 
 Suggested steps:
 
@@ -44,7 +47,7 @@ Suggested steps:
 6. The author posts a point-by-point response (`Response_to_Reviewer1_v1.pdf` or a numbered PR comment), identifying corresponding manuscript changes.
 7. The Handler tracks every numbered issue until addressed, deferred with reasons, or outstanding.
 
-A PDF attachment in PR Conversation does **not** produce per-line GitHub review threads or independently resolvable review items. For technical privacy, do not upload sensitive reports to this public sandbox. A future official workflow requires a properly permissioned repository.
+A PDF attachment in PR Conversation does **not** produce per-line GitHub review threads or independently resolvable review items. For technical privacy, do not upload sensitive reports to this public repository. Private reports require an access-controlled location; the public ISSC repository does not provide confidentiality.
 
 ## 4. Author responses and continuous discussion
 
@@ -69,7 +72,7 @@ If comments cannot attach to a file absent from the current diff, use PR **Conve
 - Review comments and PR reactions do **not automatically** confer co-authorship or builder status. Apply the currently approved collaboration and publisher policies.
 - A public repository exposes the manuscript, comments and attachments. Use fictional content only. Do not submit real unpublished analyses or proprietary Rubin data here.
 - Reviewers can generally comment with read access; requesting reviewers, labeling, committing, resolving, closing and merging have different authorization requirements. Consult the repository owner / admins rather than assuming the desired restrictions already operate.
-- The committee is exploring hosting within an official LSST organization with appropriate access and closure/merge controls. Such deployment is **not yet approved**.
+- This workflow is documented in the official ISSC organization repository. Rights-sensitive review content belongs in an appropriately restricted venue; the official public repository alone does not provide that access control.
 
 ## 7. Reviewer quick checklist
 

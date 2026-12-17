@@ -1,12 +1,15 @@
-# Role cards — ISSC PubCom mock submission review
+# Role instructions — ISSC PubCom publication review
 
-**Everyone:** work on the **same new PR opened by the volunteer author**. Do not reuse old demo PRs. Use the [asynchronous exercise guide](ASYNC_EXERCISE_GUIDE.md) for timing and [review protocol](REVIEW_PROTOCOL.md) for detailed review instructions. The current public sandbox contains **fictional training data only**; it is not official scientific or journal clearance.
+> **Repository context.** This is the public `LSSTISSC/Publications` repository. The procedures below were tested in [the PubCom sandbox](https://github.com/lionandjelka/pubcom-sandbox-test). A Draft PR is the review record; do not put restricted or confidential material in a public Issue, PR, or attachment. The approved ISSC publication policy governs real release and authorship decisions.
 
-## Volunteer corresponding Author — submission and response
 
-**Before the exercise:** follow [AUTHOR_HANDOFF.md](AUTHOR_HANDOFF.md). Create a single publication branch; prepare `summary.md` using the template and upload `manuscript_v1.pdf` plus the matching reviewable `manuscript_v1.md` in the same folder. The current mock format is PDF **and** Markdown; this is not yet a universal requirement for real manuscripts. If conversion from LaTeX or PDF is necessary, use [CONVERT_TO_MARKDOWN.md](CONVERT_TO_MARKDOWN.md).
+**Everyone:** for a paper being reviewed through GitHub, work on **one new PR** opened by the author. Do not reuse historical sandbox PRs. Use the [review protocol](REVIEW_PROTOCOL.md) for substantive requests; the [asynchronous exercise guide](ASYNC_EXERCISE_GUIDE.md) is a **fictional ten-day training example only**. All real deadlines and scientific authority follow the current ISSC publication policy.
 
-- Open **one Draft PR** against `main` named `[MOCK SUBMISSION] Photo-z uncertainty calibration with SBI` and send its URL to the Handler.
+## Corresponding Author — submission and response
+
+**Before the exercise:** follow [AUTHOR_HANDOFF.md](AUTHOR_HANDOFF.md). Create a single publication branch; prepare `summary.md` using the template and upload `manuscript_v1.pdf` plus the matching reviewable `manuscript_v1.md` in the same folder. The tested mock format is PDF **and** Markdown; this is not a universal requirement for real manuscripts. If conversion from LaTeX or PDF is necessary, use [CONVERT_TO_MARKDOWN.md](CONVERT_TO_MARKDOWN.md).
+
+- Open **one Draft PR** against `main` with a descriptive title (`[MOCK SUBMISSION]` prefix for fiction) and send its URL to the Handler.
 - The summary carries metadata; the PR description needs only links, a short introduction and the checklist. Use complete GitHub file links from the publication branch to avoid redirection to **Compare changes**.
 - Do **not** self-appoint scientific reviewers or start formal review before screening.
 
@@ -16,7 +19,7 @@
 
 ## Paper Handler — intake, facilitation, and scientific disposition
 
-**Screening:** check corresponding author, initial manuscript PDF and reviewable text, version/date, abstract, section outline, category justification, class, timeline, reviewer expertise/conflicts, rights and confidentiality. For the fictional pilot a sample `Mandatory` / `class: a — paper` / `Standard` classification may be used if clearly designated as **training**, not an actual policy determination. Request missing metadata rather than inventing it.
+**Screening:** check corresponding author, initial manuscript PDF and reviewable text, version/date, abstract, section outline, category justification, class, timeline, reviewer expertise/conflicts, rights and confidentiality. For the sandbox training exercise a sample `Mandatory` / `class: a — paper` / `Standard` classification may be used if clearly designated as **training**, not an actual policy determination. Request missing metadata rather than inventing it.
 
 **Open the review:**
 
@@ -30,7 +33,7 @@
 
 **Conclude:** prepare in PR Conversation a small table `Request | Author response | Reviewer follow-up | Outstanding condition`. Do not mark unvalidated claims scientifically resolved merely because a discussion was answered or a GitHub thread was closed. Make a **separate written recommendation** to the Chair. Do not confuse your ability to close/merge the PR with authority to approve a manuscript.
 
-**Technical safeguard:** verify with the repo owner who may edit labels, resolve threads, close PRs, merge PRs and administer branch protections. The sandbox's public visibility and available rules are not an official ISSC permission model.
+**Technical safeguard:** verify with the repo owner who may edit labels, resolve threads, close PRs, merge PRs and administer branch protections. Confirm which GitHub privileges apply in this repository; public visibility does not protect confidential content.
 
 ## Reviewer 1 — train/test independence
 
@@ -58,7 +61,7 @@
 3. Post a **separate dated PR Conversation comment** beginning `MOCK PUBCOM DECISION — return for revision / conditional hold / exercise-only process completion`, stating reasons, unresolved conditions and responsible persons.
 4. State explicitly `Training only: no authorization for real publication or journal submission is conferred by this mock exercise.`
 5. Decide whether to close the mock PR without merge or retain it as evidence. Do **not** treat technical GitHub approval or merge as a committee vote.
-6. For future official deployment, seek administrator advice on privacy, cross-collaboration membership, authority to close/merge PRs, and any limitations of personal GitHub accounts. No official migration has been approved.
+6. GitHub administrative permissions are independent of scientific authority. Keep sensitive manuscripts and private reviewer discussions outside this public repository.
 
 ## Observer / timekeeper — optional
 
@@ -79,7 +82,7 @@ Record elapsed time, unclear instructions, difficulty with the branch and file l
 
 ## Important operational notes
 
-- For this first mock, the Author, Handler and Reviewers should use **separate accounts where possible**. A coordinator's solo demonstration must label role-switch comments as **simulated** and cannot imitate an independent review approval.
+- For training, the Author, Handler and Reviewers should use **separate accounts where possible**. A coordinator's solo demonstration must label role-switch comments as **simulated** and cannot imitate an independent review approval.
 - Anyone with read access can generally comment on a PR, but branch editing, labels, reviewer requests, resolutions, closing and merging may need higher repository permissions. **Verify actual settings**, don't infer controls from labels.
 - For real manuscripts, reviewers' confidentiality, collaboration data rights and authorship provisions need appropriate policies and restricted access. The existing sandbox is public.
 - Reviewer comments do **not automatically confer** authorship or builder recognition. Current approved ISSC and journal standards govern.
