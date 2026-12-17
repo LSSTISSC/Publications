@@ -1,15 +1,35 @@
-## Pull Request Creation Checklist
+# New Software — ISSC deliverable review
 
-As the author, please confirm the following:
+## Pull Request creation checklist (Submitter)
 
-- [ ] I have added my Publication Summary Document to my branch.
-- [ ] I have included a link to github.
-- [ ] I have changed the Pull Request title to be a short description of the software product (small text box above)
-- [ ] I have assigned a member of PubCom to this Pull Request (drop down "Assignees" to the right)
+- [ ] I have created a separate branch and opened **one Draft PR** targeting `main`.
+- [ ] I have included a completed Publication Summary Document (or permitted link).
+- [ ] I have included the GitHub source repository link, release/tag/commit and documentation.
+- [ ] I have changed the PR title to a short description of the software deliverable.
+- [ ] I have identified authors, contributors, Host Interest Group, license, dependencies and data provenance.
+- [ ] I have identified reproducibility and validation information (tests, examples, environment) or stated limitations.
+- [ ] Material posted here is public-safe; private credentials/data and restricted materials are excluded.
+- [ ] I have notified PubCom; the Chair appoints the Handler and the Handler invites reviewers.
 
-## Stage of review
+**Software/release name:**  
+**Registration Issue link:**  
+**Corresponding author/maintainer:**  
+**Host Interest Group:**  
+**Summary document link:**  
+**Source repository URL:**  
+**Tag/commit/version:**  
+**Documentation/demo link:**  
+**License / dependency / data-rights statement:**
 
-Everything below is part of the review process:
+## Stage of review — Paper Handler completes
 
-- [ ] A PubCom representative has opened the review by emailing a link to this Pull Request to the ISSC with a duration of X starting on Y and thus deadline of Z.
-- [ ] . . .
+- **Handler appointed by Chair:**
+- **Category / Class / Timeline:**
+- **Review opened / deadline / time zone:**
+- **Requested reviewers and domain expertise:**
+- [ ] The PubCom representative announced the review and linked versioned source.
+- [ ] Review requests, author responses, follow-up, outstanding conditions and version changes are traceable.
+- [ ] The Handler posted a separate recommendation.
+- [ ] The Chair posted a separate dated decision.
+
+> GitHub code review, branch approval and `Merge` do not by themselves constitute an ISSC publication decision.
