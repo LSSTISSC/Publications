@@ -1,34 +1,42 @@
 ---
 name: New Generic Publication
-about: 'Template for a new publication '
-title: "Your publication name "
-labels: "status: prep"
+about: Register a proposed ISSC publication (public-safe metadata only)
+title: "Your publication name"
+labels: "status: registered"
 assignees: ''
-
 ---
 
 # [Your Publication Title]
 
 [One sentence description]
 
-Corresponding author(s):
-Contributing authors: 
-Host Interest Group: 
-Review deadline:
+**Corresponding author(s):**
+**Contributing authors:**
+**Host Interest Group:**
+**Review deadline:** [Handler to confirm]
 
-Publication type: 
-Intended publication venue: 
-Slack channel:
-Where the publication can be found: (e.g. GitHub repository for code, Zenodo for data, Overleaf for paper, etc.)
+**Publication type:**
+**Intended publication venue:**
+**Slack channel:**
+**Where the publication can be found:** [Permitted manuscript/source link; no confidential attachments]
 
 ## Abstract
 
-[describe the context, aims, methods, results, and conclusions]
+[Context, aims, methods, results and conclusions]
 
 ## Resources used
 
-[describe the resources (software, skills, data, or just enthusiasm) used for this project]
+[Software, data, expertise, facilities or other ISSC resources used]
 
 ## Detailed description
 
-[any additional details about the publication]
+[Additional details; include planned version and data-rights statement if appropriate]
+
+## Review handoff (Paper Handler)
+
+- **Assigned Handler:**
+- **Provisional category / class / timeline:**
+- **Draft Pull Request URL (one PR per paper):**
+- **First Review opened and deadline (with time zone):**
+
+> This Issue registers a proposed publication; scientific manuscript comments and revisions belong in the linked review PR or an approved restricted review location. This repository is public.
